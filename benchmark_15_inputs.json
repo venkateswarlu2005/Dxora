@@ -1,0 +1,62 @@
+﻿[
+    {
+        "id":  "shopify",
+        "url":  "https://www.shopify.com/"
+    },
+    {
+        "id":  "slack",
+        "url":  "https://slack.com/"
+    },
+    {
+        "id":  "stripe",
+        "url":  "https://stripe.com/"
+    },
+    {
+        "id":  "cloudflare",
+        "url":  "https://www.cloudflare.com/"
+    },
+    {
+        "id":  "hubspot",
+        "url":  "https://www.hubspot.com/"
+    },
+    {
+        "id":  "coursera",
+        "url":  "https://www.coursera.org/"
+    },
+    {
+        "id":  "ibm",
+        "url":  "https://www.ibm.com/"
+    },
+    {
+        "id":  "microsoft",
+        "url":  "https://www.microsoft.com/en-us/"
+    },
+    {
+        "id":  "apple",
+        "url":  "https://www.apple.com/"
+    },
+    {
+        "id":  "github",
+        "url":  "https://github.com/"
+    },
+    {
+        "id":  "zillow",
+        "url":  "https://www.zillow.com/"
+    },
+    {
+        "id":  "canva",
+        "url":  "https://www.canva.com/"
+    },
+    {
+        "id":  "paypal",
+        "url":  "https://www.paypal.com/"
+    },
+    {
+        "id":  "notion",
+        "url":  "https://www.notion.so/"
+    },
+    {
+        "id":  "verizon",
+        "url":  "https://www.verizon.com/"
+    }
+]
